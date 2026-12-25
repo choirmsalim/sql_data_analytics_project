@@ -14,7 +14,8 @@ SQL Functions Used:
 -- Explore All Countries our Customers from
 SELECT DISTINCT 
   country 
-FROM gold.dim_customers;
+FROM gold.dim_customers
+ORDER BY country;
 
 -- Explore All Product Categories 'The Major Division'
 SELECT DISTINCT 
